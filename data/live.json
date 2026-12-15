@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-10T05:04:13+00:00",
+  "generatedAt": "2026-12-15T11:28:56+00:00",
   "canada": {
     "population": 41798407,
     "populationDate": "2026-07-01",
@@ -137,7 +137,7 @@
   },
   "economy": {
     "policyRate": 2.5,
-    "policyRateDate": "2026-11-25"
+    "policyRateDate": "2026-11-30"
   },
   "sources": {
     "canadaPopulation": "Statistics Canada table 17-10-0009-01 / WDS vector 1",
