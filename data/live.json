@@ -1,14 +1,10 @@
 {
-  "generatedAt": "2026-12-15T11:28:56+00:00",
+  "generatedAt": "2026-12-16T22:13:27+00:00",
   "canada": {
-    "population": 41798407,
-    "populationDate": "2026-07-01",
-    "quarterlyGrowthPct": 0.193,
+    "population": 41859936,
+    "populationDate": "2026-10-01",
+    "quarterlyGrowthPct": 0.147,
     "history": [
-      {
-        "date": "2023-10-01",
-        "population": 40439108
-      },
       {
         "date": "2024-01-01",
         "population": 40670178
@@ -52,6 +48,10 @@
       {
         "date": "2026-07-01",
         "population": 41798407
+      },
+      {
+        "date": "2026-10-01",
+        "population": 41859936
       }
     ]
   },
@@ -137,7 +137,7 @@
   },
   "economy": {
     "policyRate": 2.5,
-    "policyRateDate": "2026-11-30"
+    "policyRateDate": "2026-12-02"
   },
   "sources": {
     "canadaPopulation": "Statistics Canada table 17-10-0009-01 / WDS vector 1",
